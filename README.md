@@ -1,1 +1,2 @@
-# RIWA-ishod2vjezba
+# Provjera 2.ishoda
+Lana Berković, 2.12.2026.
